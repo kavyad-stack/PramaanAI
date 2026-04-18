@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PramaanAI - Document Forgery Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">🔍 PramaanAI</div>
+    <span class="nav-badge">AI POWERED</span>
+</nav>
+<div id="welcomeBanner" style="
+  text-align:center;
+  padding:15px;
+  background:linear-gradient(135deg,rgba(99,102,241,0.2),rgba(139,92,246,0.2));
+  border-bottom:1px solid rgba(99,102,241,0.3);
+  font-size:18px;
+  color:#a5b4fc;
+  letter-spacing:2px;
+  animation:fadeInDown 1s ease">
+  🙏 வணக்கம் | Welcome to PramaanAI | नमस्ते
+</div>
+<div style="text-align:center;padding:10px;background:rgba(99,102,241,0.1);">
+  <button onclick="speakWelcome()" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);color:white;border:none;padding:10px 25px;border-radius:50px;cursor:pointer;font-size:14px;">
+    🔊 Click to hear Welcome
+  </button>
+</div>
+
+  <main>
+    <div class="hero">
+  <div class="hero-badge">⚡ POWERED BY GEMINI AI</div>
+  
+  <div class="brand-languages">
+    <span class="brand-tamil">பிரமாண்</span>
+    <span class="brand-dot">✦</span>
+    <span class="brand-english">PramaanAI</span>
+    <span class="brand-dot">✦</span>
+    <span class="brand-hindi">प्रमाण</span>
+  </div>
+
+  <h1>Detect Document<br><span>Forgery Instantly</span></h1>
+  <p>Upload any document and our AI will analyze it for tampering, font inconsistencies, and layout anomalies in seconds.</p>
+</div>
+
+    <div class="upload-box">
+      <div class="upload-icon">📄</div>
+      <h2>Upload Document</h2>
+      <p>Supports Images and PDF files</p>
+      <input type="file" id="fileInput" accept="image/*,.pdf">
+      <button onclick="analyzeDocument()" id="analyzeBtn">🔍 Analyze Document</button>
+    </div>
+
+    <div class="result-box" id="resultBox" style="display:none">
+      <h2>📋 Analysis Report</h2>
+      <div id="verdictBox"></div>
+      <div id="reportContent"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>PramaanAI © 2026 | Built for ThinkRoot x Vortex Hackathon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- HISTORY SECTION -->
+<div id="historyBox" style="max-width:700px;margin:0 auto 40px;padding:0 20px"></div>
